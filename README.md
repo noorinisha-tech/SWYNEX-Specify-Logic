@@ -1,6 +1,6 @@
 # VLSI Design Internship — Task 1: Specify Logic
 
-**Submitted by:** SANAH NISHA  
+**Submitted by:** NOORI NISHA  
 **Project:** Simulated Digital Controller — Logic Specification  
 **Task output:** Truth table, clock/reset assumptions, validation evidence and reproducible workflow.
 
