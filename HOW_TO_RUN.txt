@@ -1,0 +1,10 @@
+VLSI INTERNSHIP - TASK 1: SPECIFY LOGIC
+
+1. Extract this ZIP file.
+2. Keep the folder structure unchanged.
+3. Install Python 3 if needed.
+4. Open a terminal in this folder.
+5. Run: python check_logic.py
+6. Review output/truth_table.csv, output/validation.csv and output/test_log.txt.
+
+Upload the complete project folder to GitHub. The PDF is the report; the ZIP contains the report plus the working files and evidence.

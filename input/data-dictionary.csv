@@ -1,0 +1,7 @@
+field,example,meaning_or_unit
+case_id,T01,Synthetic identifier; preserve as text
+reset,0,Reset; active-high assertion in this task
+enable,0,Enable control; binary value 0 or 1
+input_a,0,Input A; binary value 0 or 1
+input_b,0,Input B; binary value 0 or 1
+expected_output,0,Expected combinational output; binary value 0 or 1
